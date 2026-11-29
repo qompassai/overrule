@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+# NOTE: store/ is deliberately NOT ignored — the persistent Relate store is
+# committed so judges can inspect the exact graph the demo runs on.

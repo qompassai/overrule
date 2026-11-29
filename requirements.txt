@@ -1,0 +1,4 @@
+# Pinned for reproducibility (verified 2026-11-29 against Relate 1.4.0).
+relate-db==1.4.0
+mcp==2.3.0
+pyyaml==6.0.4
