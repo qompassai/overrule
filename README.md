@@ -82,11 +82,13 @@ PYTHONPATH=src .venv/bin/python -m overrule.server store
 ## The demo corpus
 
 `corpus/` is a fully synthetic project, **Northstar** (a small fictional
-SaaS): 19 decision/lesson/task/incident/component records whose graph
-contains the story the demo tells — ADR-009's cookie sessions, overruled
+SaaS): 35 decision/lesson/task/incident/component records whose graph
+contains the stories the demo tells — ADR-009's cookie sessions, overruled
 by ADR-014 after the INC-7 session-fixation incident; L-22, the lesson
 INC-7 taught, contradicting the proposed AuthLib-C swap (ADR-016); tasks
-T-31 and T-12 blocked by ADR-014. No real project, employer, or personal
+T-31 and T-12 blocked by ADR-014; a second overruling (blue-green ADR-005
+→ canary ADR-019 after the INC-14 cutover outage); and an incident
+(INC-18) blocking work directly. No real project, employer, or personal
 data appears anywhere in this repository.
 
 ## Verify it
