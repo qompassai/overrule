@@ -7,3 +7,7 @@ build/
 dist/
 # NOTE: store/ is deliberately NOT ignored — the persistent Relate store is
 # committed so judges can inspect the exact graph the demo runs on.
+
+# Nix flake build outputs
+result
+.direnv/
