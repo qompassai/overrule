@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "ai.qompass/identity": {
+        "about": "https://qompass.ai/about",
+        "contact": "mailto:map@qompass.ai",
+        "githubOrganization": "https://github.com/qompassai",
+        "mcpCatalog": "https://qompass.ai/solutions/mcp-servers/",
+        "orcid": "https://orcid.org/0000-0002-0302-4812",
+        "publisher": "Qompass AI",
+        "zenodoCommunity": "https://zenodo.org/communities/qompassai"
+      },
+      "ai.qompass/overrule/generated-from": {
+        "date": "2026-12-14",
+        "generator": "pax roster-additions lane (Decision 34; authored from a live server/discover + tools/list probe of the server of record)",
+        "sourceCommit": "3ad8939"
+      }
+    }
+  },
+  "description": "Project memory for coding agents: decisions, lessons, tasks and provenance as a Relate graph.",
+  "name": "ai.qompass/overrule",
+  "packages": [],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/qompassai/overrule"
+  },
+  "title": "Overrule",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/qompassai/overrule"
+}
